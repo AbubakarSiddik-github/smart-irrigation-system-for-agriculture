@@ -1,0 +1,22 @@
+# Arduino build outputs
+*.hex
+*.elf
+*.bin
+*.o
+*.d
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+
+# Python/script cache
+__pycache__/
+*.pyc
+
+# Temporary generated previews
+tmp/
+work/
+
